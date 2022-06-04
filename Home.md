@@ -15,3 +15,9 @@ Use the button paste, or ctrl+V to paste your folder path in the textbox on the 
 # Extra functions (Not working): 
 
 Shutdown your PC after render is done, notify you via email, notify you via sms or whatsapp and send you render logs (size of folder, how many itens are in the folder, time expended on render and start and finish time).
+
+
+# Where to use RenderDog? 
+
+RenderDog use a simple algorithm that is wondered to works on any software that can render something.
+But right now, RenderDog is only avaliable on windows, in the next months i wonder to expand render dog for mac and linux, if you can help to port RenderDog please contatc me. 
