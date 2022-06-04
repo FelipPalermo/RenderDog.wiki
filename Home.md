@@ -1,6 +1,6 @@
 # First of all, what is RenderDog?
 
-RenderDog is a free open source plugin / software, trouble shooter, the main function of render dog is for notify when the render is done via email or smartphone (Not working right now).
+RenderDog is a free open source plugin / software, trouble shooter that works for every program that render something, the main function of render dog is for notify when the render is done via email or smartphone (Not working right now).
 
 
 # How it works?
