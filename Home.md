@@ -1,3 +1,8 @@
+# IMPORTANTLY
+
+At Alpha 0.0, RenderDog is only a UI project, and do not have any real usage, in the next weeks i will release alpha 0.1, that will be the first working version of RenderDog
+
+
 # First of all, what is RenderDog?
 
 RenderDog is a free open source plugin / software, trouble shooter that works for every program that render something, the main function of render dog is for notify when the render is done via email or smartphone (Not working right now).
