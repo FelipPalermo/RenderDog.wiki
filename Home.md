@@ -11,6 +11,6 @@ render dog stores your render folder size in a file and compare it with the last
 How to use : 
 Use the button paste, or ctrl+V to paste your folder path in the textbox on the center of window and click watch. 
 
-Extra functions (Not working): 
+## Extra functions (Not working): 
 
 Shutdown your PC after render is done, notify you via email, notify you via sms or whatsapp and send you render logs (size of folder, how many itens are in the folder, time expended on render and start and finish time).
