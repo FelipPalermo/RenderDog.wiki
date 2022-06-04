@@ -8,7 +8,7 @@ RenderDog is a free open source plugin / software, trouble shooter, the main fun
 render dog stores your render folder size in a file and compare it with the last scan, if after certain ammount of scans the folder size is the same, RenderDog understande your render is done and notify you. 
 
 
-#How to use : 
+# How to use : 
 
 Use the button paste, or ctrl+V to paste your folder path in the textbox on the center of window and click watch. 
 
